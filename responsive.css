@@ -1,0 +1,227 @@
+/*
+  INFINOWA responsive stylesheet
+  Loaded on every page after Tailwind CDN.
+  Tune values in :root to retheme the whole site.
+*/
+:root {
+  --brand-primary: #4f46e5;
+  --brand-dark: #111827;
+  --page-max: 80rem;
+  --section-y: clamp(2.5rem, 6vw, 5rem);
+  --section-x: clamp(1rem, 4vw, 3rem);
+  --card-radius: clamp(1rem, 4vw, 2rem);
+  --hero-radius: clamp(1.25rem, 5vw, 3rem);
+  --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { min-width: 320px; overflow-x: hidden; }
+img, iframe, video, svg { max-width: 100%; height: auto; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+button, a { touch-action: manipulation; }
+
+/* --- header / nav --- */
+header { gap: 1rem; }
+header img[alt*="Logo"] { flex: 0 0 auto; }
+header nav a, header nav span { white-space: nowrap; }
+
+main, section, footer { overflow-wrap: anywhere; }
+
+main h1, section h1 {
+  font-size: clamp(1.85rem, 5.5vw, 3.8rem) !important;
+  line-height: 1.1 !important;
+  letter-spacing: 0 !important;
+}
+section h2, main h2 {
+  font-size: clamp(1.65rem, 5vw, 3.25rem) !important;
+  line-height: 1.15 !important;
+  letter-spacing: 0 !important;
+}
+p, li, label, input, select, textarea { line-height: 1.6; }
+
+.shadow-xl, .shadow-2xl { box-shadow: var(--shadow-soft); }
+.rounded-\[3rem\], .rounded-\[2\.5rem\], .rounded-\[2rem\] { border-radius: var(--hero-radius); }
+.rounded-3xl { border-radius: var(--card-radius); }
+
+.mobile-menu-panel { max-height: calc(100vh - 7rem); overflow-y: auto; }
+.site-toast { left: 1rem; right: 1rem; max-width: 26rem; margin-left: auto; }
+
+.form-input {
+  width: 100%;
+  padding: 1rem 1.5rem;
+  border-radius: 9999px;
+  border: 1px solid #e2e8f0;
+  background: rgba(248, 250, 252, 0.7);
+  outline: none;
+  transition: border-color .2s, box-shadow .2s, background .2s;
+}
+.form-input:focus, textarea:focus {
+  border-color: var(--brand-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, .16);
+  background: #fff;
+}
+
+.used-card { display: flex; flex-direction: column; }
+.used-card ul { flex: 1; }
+.hidden-laptop { display: none; }
+[class*="-mr-16"][class*="blur-3xl"] { display: none; }
+
+/* ===========================================================
+   TABLET & MOBILE  (≤ 1023px)
+   =========================================================== */
+@media (max-width: 1023px) {
+  header { padding: 0.75rem var(--section-x) !important; }
+  header > div:last-child { margin-left: auto; }
+  header > div:last-child > button,
+  header > div:last-child .border-l { display: none; }
+
+  .mobile-menu-button { order: 2; }
+  .mobile-menu-panel { top: 5.5rem; }
+
+  /* Force ALL multi-column grids to collapse gracefully */
+  .grid.grid-cols-2,
+  .grid.grid-cols-3,
+  .grid.grid-cols-4,
+  .md\:grid-cols-2,
+  .md\:grid-cols-3,
+  .md\:grid-cols-4,
+  .lg\:grid-cols-3,
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  /* Stacks for flex rows that should become columns */
+  .flex.lg\:flex-row,
+  .flex.md\:flex-row { flex-direction: column !important; }
+}
+
+/* ===========================================================
+   MOBILE  (≤ 767px)
+   =========================================================== */
+@media (max-width: 767px) {
+  /* Logo / brand */
+  header img[alt*="Logo"] { width: 2.75rem !important; height: 2.75rem !important; }
+  header h1.font-\[Poppins\] { font-size: 1.6rem !important; }
+  header p.font-\[Poppins\] { font-size: 0.65rem !important; }
+  header .font-extrabold.text-xl { font-size: 1rem !important; }
+
+  /* Section spacing */
+  section, main {
+    padding-left: var(--section-x) !important;
+    padding-right: var(--section-x) !important;
+  }
+  section { padding-top: 3rem !important; padding-bottom: 3rem !important; }
+  main { padding-top: 2rem !important; padding-bottom: 3rem !important; }
+
+  /* Gaps */
+  .gap-8, .gap-10, .gap-12, .gap-14, .gap-16 { gap: 1.5rem !important; }
+  .space-y-8 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.25rem !important; }
+
+  /* Padding utilities */
+  .p-8, .p-10, .p-12, .md\:p-12, .md\:p-16 { padding: 1.25rem !important; }
+  .px-8, .md\:px-12 { padding-left: 1.1rem !important; padding-right: 1.1rem !important; }
+  .py-4, .py-5 { padding-top: 0.85rem !important; padding-bottom: 0.85rem !important; }
+
+  /* Typography scale */
+  .text-lg  { font-size: 0.98rem !important; }
+  .text-xl  { font-size: 1.05rem !important; }
+  .text-2xl { font-size: 1.25rem !important; }
+  .text-3xl { font-size: 1.55rem !important; }
+  .text-4xl { font-size: 1.85rem !important; }
+  .text-5xl { font-size: 2.1rem !important; }
+  .text-6xl { font-size: 2.4rem !important; }
+
+  /* All multi-column grids → single column */
+  .grid.grid-cols-2,
+  .grid.grid-cols-3,
+  .grid.grid-cols-4,
+  .md\:grid-cols-2,
+  .md\:grid-cols-3,
+  .md\:grid-cols-4,
+  .lg\:grid-cols-2,
+  .lg\:grid-cols-3,
+  .lg\:grid-cols-4 {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Hero / image blocks: let them size naturally */
+  .h-\[500px\], .md\:h-\[600px\], .h-\[600px\], .lg\:h-\[600px\] {
+    height: auto !important;
+    min-height: 18rem;
+  }
+  main .grid.grid-cols-2.gap-4 { height: auto !important; }
+  main .grid.grid-cols-2.gap-4 > div { padding-top: 0 !important; }
+  main .grid.grid-cols-2.gap-4 img { min-height: 10rem; }
+  iframe { min-height: 18rem; }
+
+  /* Hero buttons stack and center */
+  .hero-buttons,
+  .flex.flex-col.sm\:flex-row,
+  .flex.gap-4.flex-wrap {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    text-align: center !important;
+  }
+  .hero-buttons a, .hero-buttons button { width: 100% !important; justify-content: center !important; }
+
+  /* Floating CTAs */
+  .fixed.bottom-6.left-6  { left:  1rem !important; bottom: 1rem !important; }
+  .fixed.bottom-6.right-6 { right: 1rem !important; bottom: 1rem !important; }
+  .fixed.bottom-6 a { width: 3.25rem !important; height: 3.25rem !important; }
+
+  /* Used / blog cards */
+  .used-card ul { grid-template-columns: 1fr !important; }
+  #usedGrid { gap: 1.25rem !important; }
+
+  /* Footer columns stack */
+  footer .grid { grid-template-columns: 1fr !important; gap: 2rem !important; }
+  footer { text-align: center; }
+  footer .flex { justify-content: center !important; }
+
+  /* Tables become scrollable */
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+
+  /* Forms full width */
+  form .grid { grid-template-columns: 1fr !important; }
+}
+
+/* ===========================================================
+   SMALL PHONES  (≤ 480px)
+   =========================================================== */
+@media (max-width: 480px) {
+  :root { --section-x: 1rem; }
+
+  header { padding: 0.6rem 1rem !important; }
+  header img[alt*="Logo"] { width: 2.4rem !important; height: 2.4rem !important; }
+  header h1.font-\[Poppins\] { font-size: 1.35rem !important; }
+  header p.font-\[Poppins\] { font-size: 0.6rem !important; }
+
+  main h1, section h1 { font-size: 1.75rem !important; }
+  section h2, main h2 { font-size: 1.5rem !important; }
+  .text-4xl { font-size: 1.65rem !important; }
+  .text-5xl { font-size: 1.8rem !important; }
+  .text-6xl { font-size: 2rem !important; }
+
+  .p-8, .p-10, .p-12 { padding: 1rem !important; }
+  .rounded-3xl { border-radius: 1.25rem; }
+
+  .site-toast { left: .75rem; right: .75rem; bottom: 5.5rem; }
+  .mobile-menu-panel { left: .75rem; right: .75rem; top: 4.75rem; }
+}
+
+/* ===========================================================
+   TABLET  (768–1023px)
+   =========================================================== */
+@media (min-width: 768px) and (max-width: 1023px) {
+  main h1, section h1 { font-size: clamp(2.5rem, 6vw, 3.5rem) !important; }
+  section, main { padding-left: 2rem !important; padding-right: 2rem !important; }
+  .h-\[500px\], .md\:h-\[600px\] { height: 28rem !important; }
+}
+
+/* ===========================================================
+   LANDSCAPE PHONES — keep hero readable
+   =========================================================== */
+@media (max-width: 900px) and (orientation: landscape) {
+  section[class*="min-h-screen"] { min-height: auto !important; padding: 3rem var(--section-x) !important; }
+}

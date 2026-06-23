@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About INFINOWA - Tech Repair Solutions in Qatar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="image/logo.png">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        dark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #111827;
+            scroll-behavior: smooth;
+        }
+        .btn-hover:hover {
+            filter: brightness(1.1);
+            transform: translateY(-1px);
+        }
+    </style>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body class="bg-white overflow-x-hidden">
+
+ <!-- Navigation -->
+ <header class="w-full py-4 px-6 md:px-12 flex items-center justify-between bg-white sticky top-0 z-50 shadow-sm">
+        <div class="flex items-center">
+            <div class="flex items-center gap-2">
+        <!-- Logo Image -->
+        <img 
+            src="image/logo.png" 
+            alt="INFINOWA Logo" 
+            class="w-16 h-16 object-contain"
+        />
+<div class="flex flex-col">
+    <h1 class="font-[Poppins] text-[42px] font-semibold tracking-[-1px] text-slate-900 leading-none">
+        infofix
+    </h1>
+    <p class="font-[Poppins] text-xs text-slate-500 mt-1">
+        Powered by Infinowa Trading & Services W.L.L.
+    </p>
+</div>
+            </div>
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-8 font-semibold text-sm uppercase text-slate-600">
+            <a href="index.html" class="hover:text-primary transition-colors">Home</a>
+            <a href="about.html" class="hover:text-primary transition-colors">About Us</a>
+            <div class="relative group cursor-pointer">
+                <span class="hover:text-primary transition-colors">Repairs <i class="fa-solid fa-chevron-down text-[10px] ml-1"></i></span>
+            </div>
+            <a href="used.html" class="hover:text-primary transition-colors">Used</a>
+            <a href="blog.html" class="hover:text-primary transition-colors">Blogs</a>
+            <a href="contact.html" class="hover:text-primary transition-colors">Contact Us</a>
+        </nav>
+
+        <div class="flex items-center space-x-4">
+            <button class="bg-primary text-white px-6 py-2.5 rounded-full font-bold text-sm btn-hover transition-all flex items-center shadow-lg shadow-indigo-100">
+                Repair My Device <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+            </button>
+            <div class="hidden sm:flex items-center space-x-3 text-xs font-bold border-l pl-4">
+                <div class="flex flex-col items-center cursor-pointer">
+                    <img src="https://flagcdn.com/w20/gb.png" alt="English" class="w-5 h-3 object-cover rounded-sm">
+                    <span class="mt-1 text-dark">en</span>
+                </div>
+                <div class="flex flex-col items-center cursor-pointer opacity-40">
+                    <img src="https://flagcdn.com/w20/qa.png" alt="Arabic" class="w-5 h-3 object-cover rounded-sm">
+                    <span class="mt-1 text-dark">ar</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="max-w-7xl mx-auto px-6 md:px-12 py-14 md:py-10 grid grid-cols-1 lg:grid-cols-2 gap-14 items-center border-b border-slate-100">
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 bg-indigo-50 text-primary px-4 py-2 rounded-full text-xs font-black uppercase tracking-widest">
+                    <i class="fa-solid fa-screwdriver-wrench"></i> About INFINOWA
+                </div>
+                <h1 class="text-5xl md:text-6xl font-extrabold leading-[1.08] tracking-tight text-dark">
+                    Reliable Tech Repair <span class="text-primary">Built Around Trust</span>
+                </h1>
+                <p class="text-slate-500 text-lg leading-relaxed max-w-xl">
+                    INFINOWA is a Qatar-based technology service center focused on dependable repair, device care, and honest support for laptops, mobile phones, iPads, and used computers.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="contact.html?service=Device%20Repair" class="bg-primary text-white px-8 py-4 rounded-full font-bold text-lg btn-hover transition-all shadow-xl shadow-indigo-200">
+                        Book a Repair <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                    </a>
+                    <a href="tel:+97471028090" class="bg-slate-100 text-dark px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-200 transition-colors">
+                        Call Us <i class="fa-solid fa-phone ml-2 text-primary"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="relative bg-dark rounded-[3rem] overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1200" alt="INFINOWA repair technician workspace" class="w-full h-[520px] object-cover opacity-80">
+                    <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur p-6 rounded-[2rem] shadow-xl">
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div>
+                                <p class="text-3xl font-black text-dark">Fast</p>
+                                <p class="text-xs font-bold uppercase text-slate-400">Diagnosis</p>
+                            </div>
+                            <div>
+                                <p class="text-3xl font-black text-dark">3M</p>
+                                <p class="text-xs font-bold uppercase text-slate-400">Warranty</p>
+                            </div>
+                            <div>
+                                <p class="text-3xl font-black text-dark">QA</p>
+                                <p class="text-xs font-bold uppercase text-slate-400">Qatar Service</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Story -->
+        <section class="max-w-7xl mx-auto px-6 md:px-12 py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start">
+                <div>
+                    <p class="text-slate-500 font-bold uppercase tracking-widest text-xs mb-2">Our Story</p>
+                    <h2 class="text-4xl md:text-5xl font-extrabold text-dark leading-tight">Practical repair help for everyday devices.</h2>
+                </div>
+                <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-slate-50 rounded-[2rem] p-8 border border-slate-100">
+                        <i class="fa-solid fa-bullseye text-primary text-3xl mb-6"></i>
+                        <h3 class="text-2xl font-black text-dark mb-3">Our Mission</h3>
+                        <p class="text-slate-500 leading-relaxed">To make device repair simpler, clearer, and more dependable by combining skilled technicians, quality parts, and straightforward communication.</p>
+                    </div>
+                    <div class="bg-slate-50 rounded-[2rem] p-8 border border-slate-100">
+                        <i class="fa-solid fa-eye text-primary text-3xl mb-6"></i>
+                        <h3 class="text-2xl font-black text-dark mb-3">Our Vision</h3>
+                        <p class="text-slate-500 leading-relaxed">To become a trusted technology care partner in Qatar for repairs, upgrades, diagnostics, and carefully checked used laptops.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values -->
+        <section class="bg-slate-50 py-20">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 mb-12">
+                    <div>
+                        <p class="text-slate-500 font-bold uppercase tracking-widest text-xs mb-2">Why Customers Choose Us</p>
+                        <h2 class="text-4xl md:text-5xl font-extrabold text-dark">What INFINOWA stands for</h2>
+                    </div>
+                    <a href="contact.html" class="bg-white text-dark px-6 py-3 rounded-full font-bold hover:bg-primary hover:text-white transition-all border border-slate-100">
+                        Contact Team <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white p-7 rounded-3xl border border-slate-100">
+                        <i class="fa-solid fa-magnifying-glass-chart text-primary text-2xl mb-5"></i>
+                        <h3 class="font-black text-xl mb-2">Clear Diagnosis</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">We inspect the issue first and explain the repair path before starting work.</p>
+                    </div>
+                    <div class="bg-white p-7 rounded-3xl border border-slate-100">
+                        <i class="fa-solid fa-microchip text-primary text-2xl mb-5"></i>
+                        <h3 class="font-black text-xl mb-2">Quality Parts</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">We focus on reliable replacement parts and practical repair standards.</p>
+                    </div>
+                    <div class="bg-white p-7 rounded-3xl border border-slate-100">
+                        <i class="fa-solid fa-clock text-primary text-2xl mb-5"></i>
+                        <h3 class="font-black text-xl mb-2">Fast Turnaround</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Common repairs are handled quickly so your downtime stays low.</p>
+                    </div>
+                    <div class="bg-white p-7 rounded-3xl border border-slate-100">
+                        <i class="fa-solid fa-shield-halved text-primary text-2xl mb-5"></i>
+                        <h3 class="font-black text-xl mb-2">Warranty Support</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed">Eligible repairs and selected used laptops include support after service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Services Section -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-20">
+    <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+        <div>
+            <p class="text-slate-500 font-bold uppercase tracking-widest text-xs mb-2 flex items-center gap-2">
+                Services We Offer <i class="fa-solid fa-microchip text-primary"></i>
+            </p>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-dark leading-tight">
+                Comprehensive Repair Services<br>at your Fingertips
+            </h2>
+        </div>
+        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-2xl">
+            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white shadow-lg shadow-indigo-100">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+                <p class="text-slate-400 text-xs font-bold uppercase">Need Help?</p>
+                <p class="text-dark font-extrabold text-lg">+974 7102 8090</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel Wrapper -->
+    <div class="relative" id="carouselOuter">
+        <div id="fadeLeft" class="pointer-events-none absolute left-0 top-0 bottom-0 w-16 z-10"
+             style="background: linear-gradient(to right, white, transparent); opacity: 0; transition: opacity 0.2s;"></div>
+        <div class="pointer-events-none absolute right-0 top-0 bottom-0 w-16 z-10"
+             style="background: linear-gradient(to left, white, transparent);"></div>
+
+        <div id="carouselTrack">
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/lapr.jpg" alt="Laptop repair"></div>
+                <h3>Laptop & Desktop Repair Services</h3>
+                <p>Professional diagnosis and repair services for laptops and desktop computers, including upgrades, hardware replacement, and performance optimization.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/mac3.jpg" alt="Mac repair"></div>
+                <h3>MacBook, iMac & Mac Pro Repairs</h3>
+                <p>Specialized repair solutions for Apple devices including screen replacement, logic board repair, battery replacement, and software troubleshooting.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/game7.jpg" alt="Gaming PC"></div>
+                <h3>Gaming PC Customization & Upgrades</h3>
+                <p>Build, repair, and upgrade gaming PCs and professional workstations with high-performance components tailored to your needs.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/barrier.jpg" alt="Barrier repair"></div>
+                <h3>Barrier & Access Controller Repairs</h3>
+                <p>Expert repair services for barriers, speed gates, bollards, and access controller motherboards used in commercial environments.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/pcbcomp.jpg" alt="PCB repair"></div>
+                <h3>PCB Component Repairs</h3>
+                <p>Repair and restoration of critical PCB components and specialized motherboards for industrial and electronic systems.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/plcindustry.png" alt="PLC repair"></div>
+                <h3>PLC & Industrial Controller Repairs</h3>
+                <p>Expert diagnosis and repair of PLC systems and industrial controllers to minimize downtime and ensure reliable operation.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/elavator.jpg" alt="Elevator repair"></div>
+                <h3>Elevator & Lift Controller Repairs</h3>
+                <p>Professional repair services for elevator and lift controller boards used in residential and commercial buildings.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/pcbauto.png" alt="Building automation"></div>
+                <h3>Building Automation PCB Repairs</h3>
+                <p>Comprehensive repair solutions for building automation systems, control boards, and electronic management units.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/recovery2.jpg" alt="Data recovery"></div>
+                <h3>Data Recovery Services</h3>
+                <p>Recover valuable files, photos, and business data from damaged hard drives, SSDs, USB drives, and memory cards.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="svc-card">
+                <div class="svc-img"><img src="image/spare.png" alt="Electronic parts"></div>
+                <h3>Electronic Spare Parts & PCB Distribution</h3>
+                <p>Supply and distribution of electronic spare parts, PCB components, and specialized motherboards for industrial applications.</p>
+                <a href="#">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    #carouselOuter {
+        cursor: grab;
+        user-select: none;
+    }
+    #carouselOuter:active {
+        cursor: grabbing;
+    }
+    #carouselTrack {
+        display: flex;
+        gap: 20px;
+        overflow-x: scroll;
+        overflow-y: visible;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 8px;
+    }
+    #carouselTrack::-webkit-scrollbar {
+        display: none;
+    }
+    .svc-card {
+        flex: 0 0 calc(25% - 15px);
+        min-width: 0;
+        background: white;
+        border-radius: 2rem;
+        padding: 1.5rem;
+        border: 1.5px solid #F1F5F9;
+        box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+        transition: border-color 0.2s;
+        cursor: pointer;
+    }
+    .svc-card:hover {
+        border-color: #4F46E5;
+    }
+    .svc-img {
+        width: 100%;
+        height: 180px;
+        border-radius: 1rem;
+        overflow: hidden;
+        background: #E5E7EB;
+        margin-bottom: 1.25rem;
+    }
+    .svc-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s;
+    }
+    .svc-card:hover .svc-img img {
+        transform: scale(1.05);
+    }
+    .svc-card h3 {
+        font-size: 1rem;
+        font-weight: 800;
+        color: #111827;
+        margin-bottom: 0.75rem;
+        line-height: 1.3;
+    }
+    .svc-card p {
+        font-size: 0.8rem;
+        color: #6B7280;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+    }
+    .svc-card a {
+        color: #4F46E5;
+        font-weight: 700;
+        font-size: 0.85rem;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: gap 0.2s;
+    }
+    .svc-card:hover a {
+        gap: 10px;
+    }
+</style>
+
+<script>
+    const svcOuter = document.getElementById('carouselOuter');
+    const svcTrack = document.getElementById('carouselTrack');
+    const svcFadeLeft = document.getElementById('fadeLeft');
+
+    svcTrack.addEventListener('scroll', function () {
+        svcFadeLeft.style.opacity = svcTrack.scrollLeft > 10 ? '1' : '0';
+    });
+
+    let svcOver = false;
+    svcOuter.addEventListener('mouseenter', () => svcOver = true);
+    svcOuter.addEventListener('mouseleave', () => svcOver = false);
+
+    document.addEventListener('wheel', function (e) {
+        if (!svcOver) return;
+        const atStart = svcTrack.scrollLeft <= 0;
+        const atEnd = svcTrack.scrollLeft + svcTrack.clientWidth >= svcTrack.scrollWidth - 2;
+        if (atStart && e.deltaY < 0) return;
+        if (atEnd && e.deltaY > 0) return;
+        e.preventDefault();
+        svcTrack.scrollLeft += e.deltaY * 1.5;
+    }, { passive: false });
+
+    let svcDrag = false, svcStartX = 0, svcStartScroll = 0;
+    svcOuter.addEventListener('mousedown', e => {
+        svcDrag = true;
+        svcStartX = e.pageX;
+        svcStartScroll = svcTrack.scrollLeft;
+    });
+    document.addEventListener('mousemove', e => {
+        if (!svcDrag) return;
+        svcTrack.scrollLeft = svcStartScroll - (e.pageX - svcStartX);
+    });
+    document.addEventListener('mouseup', () => { svcDrag = false; });
+</script>
+
+        <!-- Process -->
+        <section class="bg-dark text-white py-20">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <p class="text-primary font-black uppercase tracking-widest text-xs mb-3">How We Work</p>
+                        <h2 class="text-4xl md:text-5xl font-extrabold mb-6">A clear repair process from first contact to handover.</h2>
+                        <p class="text-slate-300 leading-relaxed mb-8">You should not need to guess what is wrong with your device or what the repair will involve. Our process is built to keep you informed.</p>
+                        <a href="contact.html?service=Device%20Diagnosis" class="inline-flex bg-primary text-white px-8 py-4 rounded-full font-black btn-hover transition-all">
+                            Request Diagnosis <i class="fa-solid fa-arrow-right ml-3 mt-1"></i>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div class="bg-white/5 border border-white/10 p-7 rounded-3xl">
+                            <span class="text-primary font-black text-3xl">01</span>
+                            <h3 class="text-xl font-black mt-4 mb-2">Tell Us the Issue</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">Send the device details through contact form, call, or WhatsApp.</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 p-7 rounded-3xl">
+                            <span class="text-primary font-black text-3xl">02</span>
+                            <h3 class="text-xl font-black mt-4 mb-2">Device Check</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">We inspect hardware, software, battery, and visible damage.</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 p-7 rounded-3xl">
+                            <span class="text-primary font-black text-3xl">03</span>
+                            <h3 class="text-xl font-black mt-4 mb-2">Repair Approval</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">You receive the repair option before work begins.</p>
+                        </div>
+                        <div class="bg-white/5 border border-white/10 p-7 rounded-3xl">
+                            <span class="text-primary font-black text-3xl">04</span>
+                            <h3 class="text-xl font-black mt-4 mb-2">Quality Handover</h3>
+                            <p class="text-slate-400 text-sm leading-relaxed">We test the device and explain any warranty support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- Locations and CTA -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 py-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+
+        <div>
+            <p class="text-slate-500 font-bold uppercase tracking-widest text-xs mb-2">
+                Our Service Center
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-extrabold text-dark mb-6">
+                Trusted Technology Support in Doha, Qatar
+            </h2>
+
+            <p class="text-slate-500 leading-relaxed mb-8">
+                INFINOWA is based in Doha, providing professional solutions for laptop and desktop repairs, Mac repairs, gaming PC upgrades, industrial controller diagnostics, PCB restoration, data recovery, and electronic spare parts distribution. Our experienced technicians are committed to delivering dependable workmanship, genuine components, and expert technical support.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+
+                <div class="flex items-center gap-3 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-location-dot text-primary"></i>
+                    <span class="font-bold">Doha, Qatar</span>
+                </div>
+
+                <div class="flex items-center gap-3 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-screwdriver-wrench text-primary"></i>
+                    <span class="font-bold">Expert Repairs</span>
+                </div>
+
+                <div class="flex items-center gap-3 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-shield-halved text-primary"></i>
+                    <span class="font-bold">Genuine Parts</span>
+                </div>
+
+                <div class="flex items-center gap-3 bg-slate-50 p-5 rounded-2xl border border-slate-100">
+                    <i class="fa-solid fa-headset text-primary"></i>
+                    <span class="font-bold">Dedicated Support</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="bg-slate-50 rounded-[3rem] p-10 border border-slate-100">
+            <div class="w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center text-2xl mb-8">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+
+            <h3 class="text-3xl font-black text-dark mb-4">
+                Need help with your device today?
+            </h3>
+
+            <p class="text-slate-500 leading-relaxed mb-8">
+                Send us your device model and describe the issue you're experiencing. Our team will guide you with the most suitable repair solution and the next best steps.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+                <a href="contact.html"
+                   class="bg-primary text-white px-7 py-4 rounded-full font-black btn-hover transition-all">
+                    Contact Us
+                </a>
+
+                <a href="https://wa.me/97471028090"
+                   target="_blank"
+                   class="bg-white text-dark px-7 py-4 rounded-full font-black border border-slate-100 hover:border-primary transition-all">
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+    </main>
+
+    <!-- Dark Footer -->
+    <footer class="bg-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-white/10 pb-12 mb-12 gap-8">
+                <div class="flex items-center gap-6">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center text-2xl"><i class="fa-solid fa-headset"></i></div>
+                    <div>
+                        <p class="text-xl font-bold">Need Any Support For Your Device?</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center text-primary"><i class="fa-brands fa-whatsapp text-2xl"></i></div>
+                    <div>
+                        <p class="text-slate-400 text-xs font-bold uppercase">WhatsApp Us</p>
+                        <p class="text-lg font-black">+974 7102 8090</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+                <div>
+                    <div class="flex items-center gap-2 mb-8">
+                        <img src="image/logo.png" alt="INFINOWA Logo" class="w-20 h-20 object-contain" />
+                        <span class="font-black text-2xl tracking-tighter uppercase">INFINOWA</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-8">Your trusted repair partner in Qatar for laptops, mobiles, tablets, and checked used computers.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition-all"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition-all"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center hover:bg-primary transition-all"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Services</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Laptop repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> MacBook repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Dell repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> HP repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Acer repair</li>
+                    </ul>
+                </div>
+
+                <div class="pt-16">
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Asus repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> iMac repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Apple repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Surface Pro repair</li>
+                        <li class="flex items-center gap-2 hover:text-primary cursor-pointer"><i class="fa-solid fa-check text-primary text-[10px]"></i> Lenovo repair</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xl font-bold mb-8">Useful Links</h4>
+                    <ul class="space-y-4 text-slate-400 text-sm">
+                        <li class="hover:text-primary cursor-pointer">About us</li>
+                        <li class="hover:text-primary cursor-pointer">Laptop Repair Qatar</li>
+                        <li class="hover:text-primary cursor-pointer">Laptop Repair Doha</li>
+                        <li class="hover:text-primary cursor-pointer">Contact us</li>
+                        <li class="hover:text-primary cursor-pointer">Privacy Policy</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center pt-10 border-t border-white/5 text-slate-500 text-xs">
+                <p>INFINOWA 2025 | All Rights Reserved</p>
+                <p class="hover:text-white cursor-pointer mt-4 md:mt-0">Contact Us</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 left-6 z-50">
+        <a href="https://wa.me/97471028090" target="_blank" class="w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+            <i class="fa-brands fa-whatsapp text-3xl"></i>
+        </a>
+    </div>
+
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="tel:+97471028090" class="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+            <i class="fa-solid fa-phone text-2xl"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
